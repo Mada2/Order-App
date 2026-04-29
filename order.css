@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height:a 100vh;
+    background: linear-gradient(135deg, #fff6f6, #e6e6e6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}   
+.box-container {
+    background: #fff;
+    width: 350px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+.header-inner{
+   height: 150px;
+   background-image: url(https://img.freepik.com/free-photo/top-view-delicious-homemade-sandwich-left-side-gray-ice-distressed-isolated-surface_179666-34235.jpg?semt=ais_hybrid&w=740&q=80);
+   background-size: cover;
+   background-position: center;
+   position: relative; 
+   color: white;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+}
+
+/*overlay intunecat*/
+.header-inner::before {
+    content: "";
+    position:absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+
+}
+
+.header-inner h1,
+.header-inner h3 {
+    position: relative;
+    z-index: 1;
+    font-family: "Smythe", system-ui;
+    font-weight:10;
+    margin-left: -70%;
+}
+.header-inner {
+    font-size: 18px;
+}
+.header-inner h3 {
+    font-size: 14px;
+   
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+    margin-left: 10px;
+    width: 90%;
+    border-bottom: 1px solid lightgray;
+}
+
+.item-content {
+    display: flex;
+    gap: 15px;
+    
+}
+
+.emoji {
+    width:70px;
+    height: 89px;
+    font-size: 40px;
+
+}
+
+.name {
+    font-family: "Smythe", system-ui;
+    font-weight: lighter;
+    height: 17px;
+
+}
+
+.description {
+    font-family: "Smythe", system-ui;
+    font-size: small;
+    color: rgb(114, 114, 114);
+    margin-top: 15px;
+}
+
+.price {
+    font-family: "Smythe", system-ui;
+    font-weight: lighter;
+    width: 19px;
+    height: 24px;
+    margin-top: 10px;
+}
+
+.add-btn {
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #dedede;
+    background: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;   
+    margin-left: auto;
+}
+
+.add-btn:hover {
+    color: green;
+}
+
+.your-order {
+    margin-top: 10%;
+    display: flex;
+    justify-content: center;
+    font-family: "Smythe", system-ui;
+    font-weight: lighter;
+}
+
+.order-item{
+    margin-top: 10%;
+    display: flex;
+    align-items: center;
+    margin-left: 10%;
+    width: 70%;
+    justify-content: space-between;
+    
+}
+
+.order-item-left{
+    display: flex;
+    align-items: center;
+    gap: 8%;
+}
+
+.order-item-name{
+    font-family: "Smythe", system-ui;
+    font-weight: lighter;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    white-space: nowrap;
+}
+
+.price-item{
+   font-weight: bold;
+   margin-left: auto;
+   white-space: nowrap;
+   text-align: right;
+}
+
+.remove-btn{
+    /* display: flex; */
+    background: none;
+    border: none;
+    color:#bbb; 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    cursor: pointer;
+    font-size:0.65rem;
+    
+}
+
+.remove-btn:hover {
+    color: red;
+}
+
+.summary {
+    margin: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10%;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top:1px solid rgb(47, 47, 47);
+    width: 70%;
+    text-align: center;
+}
+
+.total {
+
+    font-family: "Smythe", system-ui;
+    font-weight:normal;
+    font-size: 1.1rem;
+    
+}
+
+.total-price{
+    font-weight:bold;
+    white-space: nowrap;
+    text-align:right;  
+}
+
+.complete-btn{
+   background:#16DB99;
+   color:white ;
+   font-family:verdana;
+   font-weight: bold;
+   border: none;
+   border-radius: 5%;
+   display: block;
+   margin: 10px auto 15px auto;
+   width: 250px;
+   height: 40px;
+   cursor: pointer;
+   opacity: 1;
+   transition: opacity 0.2s ease-in-out;
+}
+
+.complete-btn:hover{
+   opacity: 0.5;
+    
+}
